@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- header -->
+    <div class="header h-40 w-screen bg-gray-100 flex flex-col items-center justify-center">
+        <div class="logo">
+            <img class="h-15" src="./logo.png" alt="">
+        </div>
+            <ul class="flex flex-row py-6">
+                <li class="list px-4 max-[500px]:text-xs max-[500px]:px-2 hover:text-pink-500"><a href="#home">HOME</a></li>
+                <li class="list px-4 max-[500px]:text-xs max-[500px]:px-2 hover:text-pink-500"><a href="#about">ABOUT</a></li>
+                <li class="list px-4 max-[500px]:text-xs max-[500px]:px-2 hover:text-pink-500"><a href="#services">SERVICES</a></li>
+                <li class="list px-4 max-[500px]:text-xs max-[500px]:px-2 hover:text-pink-500"><a href="#gallery">GALLERY</a></li>
+                <li class="list px-4 max-[500px]:text-xs max-[500px]:px-2 hover:text-pink-500"><a href="#contacts">CONTACT</a></li>
+            </ul>
+        </div>
+        <!-- Home -->
+         <div id="home" class="relative h-80 w-screen">
+          <img class="w-full h-full object-cover " 
+    src="/bride-groom-wedding-reception.jpg" 
+    alt="">
+  <div class="absolute inset-0 flex items-center justify-center">
+    <h3 class="text-3xl md:text-5xl text-white text-center">
+      Make Your Wedding Memorable
+    </h3>
+    </div>
+     </div>
+         <!-- about -->
+  <h2 class="text-pink-500 font-semibold mb-4 text-xl text-center mb-8">ABOUT US</h2>
+<section id="about" class="bg-gray-100 py-12 px-6">
+  <div class="container mx-auto flex flex-col md:flex-row items-center gap-8">
+    <div class="w-full md:w-1/2">
+      <img 
+        src="./andreas-ronningen-S2YssLw97l4-unsplash.jpg" 
+        alt="Wedding"
+        class=" w-full h-auto rounded-2xl object-cover"/>
+    </div>
+    <div class="w-full md:w-1/2 text-center md:text-left">
+      <h2 class="text-3xl font-bold mb-6">Best Memorable Day of Your Life</h2>
+      <p class="text-gray-600 leading-relaxed mb-6 text-justify">
+        We are experienced wedding planners. We offer the service to make it the best day of your life.
+        We handle destination weddings, decoration, catering services, and drinks for the guests.
+      </p>
+      <p class="text-gray-600 leading-relaxed mb-6 max-[600px]:text-justify">
+        We have done more than <span class="font-semibold">15,000 weddings</span> successfully and
+        have the best team to make everything perfect. Try us today for the best experience.
+      </p>
+      <div class="max-[500px]:text-justify pt-6">
+      <a href="#contact"
+        class="inline-block bg-pink-500 hover:bg-pink-600 text-white font-semibold py-3 px-6 rounded-lg">
+          Make an Appointment
+      </a>
+     </div>
+    </div>
+  </div>
+</section>
+ <div id="contact" class="hidden fixed inset-0 items-center justify-center backdrop-blur-sm">
+    <div class="bg-white rounded-2xl shadow-lg w-96 p-6 relative">
+      <!-- form -->
+      <a href="#" class="absolute top-3 right-3 text-gray-600 hover:text-black text-xl">&times;</a>
+
+      <h2 class="text-2xl font-semibold text-center">Make an Appointment</h2>
+
+      <form action="#" class="flex flex-col space-y-4">
+        <input type="text" placeholder="Your Name" class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+        <input type="email" placeholder="Your Email" class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+        <input type="tel" placeholder="Your Phone Number" class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+        <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700">Submit</button>
+      </form>
+    </div>
+  </div>
+<!-- services -->
+ <h2 class="text-pink-500 font-semibold mb-4 text-xl text-center">OUR SERVICES</h2>
+ <section id="services" class="bg-gray-100 py-12 px-6">
+  <div class="container mx-auto flex flex-col md:flex-row items-center justify-center gap-8">
+    <div class="w-full md:w-1/2 text-center md:text-left">
+      
+      <p class="text-gray-600 leading-relaxed mb-3 text-justify">
+        We specialize in creating unforgettable wedding experiences tailored to your vision and style. From intimate gatherings to grand celebrations, our team takes care of every detail—venue selection, decoration, catering, photography, and entertainment—so you can focus on cherishing every moment.
+      </p>
+      <p class="text-gray-600 leading-relaxed mb-3 text-justify">
+       With years of expertise and a passion for perfection, we transform your dream wedding into reality. Whether it’s a destination wedding, a traditional ceremony, or a modern celebration, we ensure everything flows seamlessly and beautifully, leaving you and your guests with lasting memories.
+      </p>
+      <div class="max-[500px]:text-justify pt-6">
+      <a href="#explore"
+        class="inline-block bg-pink-500 hover:bg-pink-600 text-white font-semibold py-3 px-6 rounded-lg">
+          Explore
+      </a>
+     </div>
+    </div>
+    <div class="w-full md:w-1/2 flex justify-center">
+      <img 
+        src="./pexels-imagestudio-2038258.jpg" alt="Wedding"class=" w-full h-auto rounded-2xl object-cover"/>
+    </div>
+  </div>
+ </section>
+ <!-- explore -->
+  <section id="explore" class="py-12 bg-gray-100">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-8 px-6 md:px-20">
+    <div class="text-center flex flex-col items-center">
+      <div class="w-16 h-16  flex items-center justify-center rounded-full bg-white text-white text-3xl mb-4 hover:scale-110 hover:shadow-lg hover:bg-gray-300">
+        <img class="w-8 h-8 transition duration-300 ease-in-out" src="./ring-removebg-preview.png" alt="">
+      </div>
+      <h3 class="text-lg font-semibold mb-2">Wedding Planning</h3>
+      <p class="text-sm text-gray-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean commodo ligula eget.</p>
+    </div>
+    <div class="text-center flex flex-col items-center">
+      <div class="w-16 h-16 mx-auto flex items-center justify-center rounded-full bg-white text-white text-3xl mb-4 hover:scale-110 hover:shadow-lg hover:bg-gray-300">
+        <img class="w-8 h-8 transition duration-300 ease-in-out" src="./calendar.png" alt="">
+      </div>
+      <h3 class="text-lg font-semibold mb-2">Event Management</h3>
+      <p class="text-sm text-gray-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean commodo ligula eget.</p>
+    </div>
+    <div class="text-center flex flex-col items-center">
+      <div class="w-16 h-16 mx-auto flex items-center justify-center rounded-full bg-white text-white text-3xl mb-4 hover:scale-110 hover:shadow-lg hover:bg-gray-300">
+        <img class="w-8 h-8 transition duration-300 ease-in-out" src="./tent.png" alt="">
+      </div>
+      <h3 class="text-lg font-semibold mb-2">Tent Rental</h3>
+      <p class="text-sm text-gray-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean commodo ligula eget.</p>
+    </div>
+    <div class="text-center flex flex-col items-center">
+      <div class="w-16 h-16 mx-auto flex items-center justify-center rounded-full bg-white text-white text-3xl mb-4 hover:scale-110 hover:shadow-lg hover:bg-gray-300">
+      <img class="w-8 h-8 transition duration-300 ease-in-out" src="./plate.png" alt="">
+      </div>
+      <h3 class="text-lg font-semibold mb-2">Catering Services</h3>
+      <p class="text-sm text-gray-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean commodo ligula eget.</p>
+    </div>
+  </div>
+</section>
+<!-- gallery -->
+<div id="gallery" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-3 lg:grid-cols-6 gap-4">
+    <img class="object-cover w-full h-auto rounded-lg grayscale hover:grayscale-0 transition duration-500" src="https://apis.xogrp.com/media-api/images/21989066-124d-11e4-843f-22000aa61a3e" alt="">
+    <img class="object-cover w-full h-auto rounded-lg grayscale hover:grayscale-0 transition duration-500" src="https://cdn.pixabay.com/photo/2016/11/29/09/57/wedding-1868868_1280.jpg" alt="">
+    <img class="object-cover w-full h-auto rounded-lg grayscale hover:grayscale-0 transition duration-500" src="https://images.pexels.com/photos/256737/pexels-photo-256737.jpeg?cs=srgb&dl=beautiful-blur-bridal-256737.jpg&fm=jpg" alt="">
+    <img class="object-cover w-full h-auto rounded-lg grayscale hover:grayscale-0 transition duration-500" src="https://tse3.mm.bing.net/th/id/OIP.eVbyC0z0Y9ddYJV2pZkX5QHaE7?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+    <img class="object-cover w-full h-auto rounded-lg grayscale hover:grayscale-0 transition duration-500" src="https://images.pexels.com/photos/1023233/pexels-photo-1023233.jpeg?cs=srgb&dl=fashion-hands-love-1023233.jpg&fm=jpg" alt="">
+    <img class="object-cover w-full h-auto rounded-lg grayscale hover:grayscale-0 transition duration-500" src="https://images.pexels.com/photos/2959192/pexels-photo-2959192.jpeg" alt="">
+</div>
+<!-- footer -->
+ <footer id="contacts" class="bg-gray-100 text-center py-6 mt-10 border-t">
+  <h3 class="text-lg font-semibold text-gray-800">Wedding plan</h3>
+  <p class="text-gray-600 text-sm mt-2">
+    We provide quality services to make your special moments memorable.  
+    Book your appointment with us today and experience excellence.
+  </p>
+  <p class="text-gray-500 text-xs mt-4">
+    <hr>
+    © 2025 Your Company. All rights reserved.
+  </p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,10 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}    
+#contact:target {
+      display: flex;
+    }
+html{
+  scroll-behavior: smooth;
+}
